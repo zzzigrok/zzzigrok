@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="154" viewBox="0 0 410 154" role="img" aria-labelledby="title">
+  <title id="title">Tolstoy 2.1 — Генерация текста в стиле русской классики</title>
+  <defs>
+    <linearGradient id="tint" x1="0" x2="1" y1="0.35" y2="0.75">
+      <stop stop-color="#161931"/><stop offset=".48" stop-color="#1b1b38"/><stop offset="1" stop-color="#563144"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .compact {display:none}
+    @media (max-width:275px) {
+      .compact {display:inline}
+      .normal {display:none}
+      .name {font-size:39px}
+    }
+    @media (max-width:135px) {
+      .name {font-size:46px}
+      .compact {font-size:39px}
+      .art {display:none}
+    }
+  </style>
+  <rect x="1" y="3" width="408" height="148" rx="14" fill="url(#tint)" stroke="#ffbc7d" stroke-opacity=".25" stroke-width="1.5"/>
+  <g font-family="Consolas,'Liberation Mono',monospace" font-size="25" font-weight="bold" fill="#fff2dc">
+    <text class="name" x="22" y="60" letter-spacing="-.8">Tolstoy 2.1</text>
+  </g>
+  <g font-family="Arial,'Liberation Sans',sans-serif" font-size="17" fill="#deddf2">
+    <text class="normal" x="23" y="87">Генерация текста в стиле<tspan x="23" dy="23">русской классики</tspan></text>
+    <text class="compact" x="23" y="113" fill="#ffbc7d" font-size="32">Стиль и текст</text>
+  </g>
+  <path fill="none" stroke="#ffbc7d" stroke-width="2.5" d="M377 21h13v13m0-13-14 14"/>
+  <g class="art" transform="translate(268 24) scale(2.85)" shape-rendering="crispEdges">
+<g opacity=".6">  <g id="specks">
+    <path fill="#ffbc7d" d="M19 16h1v1h-1zM13 7h1v1h-1zM17 20h1v1h-1zM5 28h1v1h-1zM15 26h1v1h-1zM5 36h1v1h-1zM19 4h1v1h-1z"/>
+    <path fill="#563144" d="M14 35h1v1h-1zM37 3h1v1h-1zM32 23h1v1h-1zM12 30h1v1h-1zM25 32h1v1h-1zM3 3h1v1h-1z"/>
+    <path fill="#8474ad" d="M25 26h1v1h-1zM2 31h1v1h-1zM7 30h1v1h-1zM5 3h1v1h-1z"/>
+  </g>
+</g>  <g id="stars">
+    <path fill="#ffbc7d" d="M3 10h1v2h1v1h1v1h-1v1h-1v2h-1v-2h-1v-1h-1v-1h1v-1h1zM37 24h1v2h1v1h1v1h-1v1h-1v2h-1v-2h-1v-1h-1v-1h1v-1h1z"/>
+    <path fill="#ffd2a4" d="M29 2h1v2h1v1h1v1h-1v1h-1v2h-1v-2h-1v-1h-1v-1h1v-1h1z"/>
+  </g>
+  <g id="shadow">
+    <path fill="#11132d" d="M7 34h26v1h1v1h1v-1h-1v1h-1v1h-26v-1h-1v-1h-1v--1h1v-1h1z"/>
+  </g>
+  <g id="book">
+    <path fill="#11142f" d="M4 13h13v2h5v-2h13v20H23v2h-7v-2H4z"/>
+    <path fill="#a4433b" d="M5 14h29v18h-29z"/>
+    <path fill="#e08956" d="M6 13h27v17h-27z"/>
+    <path fill="#ffbe78" d="M7 12h24v17h-24z"/>
+    <path fill="#fff0b0" d="M8 11h7v1h2v1h2v15h-2v-1h-2v-1H8zM21 13h2v-1h3v-1h6v15h-7v1h-2v1h-2z"/>
+    <path fill="#df8650" d="M19 14h2v16h-2z"/>
+    <path fill="#cc8452" d="M10 15h5v1h-5zM23 15h6v1h-6zM10 18h6v1h-6zM23 18h5v1h-5zM10 21h7v1h-7zM23 21h4v1h-4zM10 24h5v1h-5zM23 24h3v1h-3z"/>
+    <path fill="#d34147" d="M12 26h3v9h-3zM12 34h1v2h-1zM14 34h1v2h-1z"/>
+  </g>
+  <g id="quill">
+    <path fill="#673450" d="M30 3h6v1h-6zM28 4h2v1h-2zM34 4h1v1h-1zM26 5h2v1h-2zM33 5h2v1h-2zM25 6h1v1h-1zM33 6h1v1h-1zM24 7h1v1h-1zM32 7h2v1h-2zM23 8h1v1h-1zM31 8h2v1h-2zM23 9h1v1h-1zM30 9h2v1h-2zM22 10h1v1h-1zM30 10h2v1h-2zM22 11h1v1h-1zM29 11h2v1h-2zM21 12h1v1h-1zM28 12h2v1h-2zM21 13h1v1h-1zM27 13h2v1h-2zM21 14h1v1h-1zM26 14h2v1h-2zM21 15h1v1h-1zM25 15h2v1h-2zM22 16h1v1h-1zM24 16h2v1h-2zM22 17h2v1h-2z"/>
+    <path fill="#ffe68a" d="M30 4h1v1h-1zM28 5h2v1h-2zM26 6h2v1h-2zM31 6h2v1h-2zM25 7h1v1h-1zM29 7h3v1h-3zM24 8h1v1h-1zM28 8h2v1h-2zM24 9h1v1h-1zM27 9h2v1h-2zM23 10h1v1h-1zM26 10h2v1h-2zM25 11h1v1h-1zM22 12h1v1h-1zM24 12h1v1h-1zM24 13h1v1h-1zM23 14h1v1h-1zM22 15h1v1h-1z"/>
+    <path fill="#fff4d2" d="M31 4h3v1h-3zM30 5h3v1h-3zM28 6h3v1h-3zM26 7h3v1h-3zM25 8h3v1h-3zM25 9h2v1h-2zM24 10h2v1h-2zM23 11h2v1h-2zM23 12h1v1h-1zM22 13h2v1h-2zM22 14h1v1h-1z"/>
+    <path fill="#fca644" d="M30 8h1v1h-1zM29 9h1v1h-1zM28 10h2v1h-2zM26 11h3v1h-3zM25 12h3v1h-3zM25 13h2v1h-2zM24 14h2v1h-2zM23 15h2v1h-2zM23 16h1v1h-1z"/>
+    <path fill="#c46549" d="M21 19h1v1h-1zM22 18h1v1h-1zM23 17h1v1h-1zM24 16h1v1h-1zM24 15h1v1h-1zM25 14h1v1h-1zM26 13h1v1h-1zM27 12h1v1h-1zM28 11h1v1h-1zM29 10h1v1h-1zM29 9h1v1h-1zM30 8h1v1h-1zM31 7h1v1h-1zM32 6h1v1h-1z"/>
+    <path fill="#b85244" d="M19 23h1v1h-1zM20 22h1v1h-1zM20 21h1v1h-1zM21 20h1v1h-1zM22 19h1v1h-1zM22 18h1v1h-1zM23 17h1v1h-1zM23 16h1v1h-1zM24 15h1v1h-1zM25 14h1v1h-1zM25 13h1v1h-1zM26 12h1v1h-1z"/>
+  </g>
+  </g>
+</svg>

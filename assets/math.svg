@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="154" viewBox="0 0 410 154" role="img" aria-labelledby="title">
+  <title id="title">Pythagoras — Трансформер для решения арифметических задач</title>
+  <defs>
+    <linearGradient id="tint" x1="0" x2="1" y1="0.35" y2="0.75">
+      <stop stop-color="#161931"/><stop offset=".48" stop-color="#1b1b38"/><stop offset="1" stop-color="#3d3064"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .compact {display:none}
+    @media (max-width:275px) {
+      .compact {display:inline}
+      .normal {display:none}
+      .name {font-size:39px}
+    }
+    @media (max-width:135px) {
+      .name {font-size:46px}
+      .compact {font-size:39px}
+      .art {display:none}
+    }
+  </style>
+  <rect x="1" y="3" width="408" height="148" rx="14" fill="url(#tint)" stroke="#c5a5ff" stroke-opacity=".25" stroke-width="1.5"/>
+  <g font-family="Consolas,'Liberation Mono',monospace" font-size="25" font-weight="bold" fill="#fff2dc">
+    <text class="name" x="22" y="60" letter-spacing="-.8">Pythagoras</text>
+  </g>
+  <g font-family="Arial,'Liberation Sans',sans-serif" font-size="17" fill="#deddf2">
+    <text class="normal" x="23" y="87">Трансформер для решения<tspan x="23" dy="23">арифметических задач</tspan></text>
+    <text class="compact" x="23" y="113" fill="#c5a5ff" font-size="32">Арифметика</text>
+  </g>
+  <path fill="none" stroke="#c5a5ff" stroke-width="2.5" d="M377 21h13v13m0-13-14 14"/>
+  <g class="art" transform="translate(268 24) scale(2.85)" shape-rendering="crispEdges">
+<g opacity=".6">  <g id="specks">
+    <path fill="#c5a5ff" d="M30 24h1v1h-1zM29 17h1v1h-1zM26 29h1v1h-1zM2 7h1v1h-1zM4 29h1v1h-1z"/>
+    <path fill="#3d3064" d="M16 11h1v1h-1zM6 15h1v1h-1zM11 19h1v1h-1zM22 17h1v1h-1zM17 29h1v1h-1zM29 21h1v1h-1zM31 14h1v1h-1z"/>
+    <path fill="#8474ad" d="M8 20h1v1h-1zM9 9h1v1h-1zM16 22h1v1h-1zM29 37h1v1h-1zM1 35h1v1h-1z"/>
+  </g>
+</g>  <g id="stars">
+    <path fill="#c5a5ff" d="M3 10h1v2h1v1h1v1h-1v1h-1v2h-1v-2h-1v-1h-1v-1h1v-1h1zM37 24h1v2h1v1h1v1h-1v1h-1v2h-1v-2h-1v-1h-1v-1h1v-1h1z"/>
+    <path fill="#ffd2a4" d="M29 2h1v2h1v1h1v1h-1v1h-1v2h-1v-2h-1v-1h-1v-1h1v-1h1z"/>
+  </g>
+  <g id="shadow">
+    <path fill="#11132d" d="M7 34h26v1h1v1h1v-1h-1v1h-1v1h-26v-1h-1v-1h-1v--1h1v-1h1z"/>
+  </g>
+  <g id="lcd">
+    <path fill="#11142f" d="M10 5h20v1h1v1h1v27h-1v1h-1v1h-20v-1h-1v-1h-1v-27h1v-1h1z"/>
+    <path fill="#7856b0" d="M11 5h18v1h1v1h1v26h-1v1h-1v1h-18v-1h-1v-1h-1v-26h1v-1h1z"/>
+    <path fill="#cca4ff" d="M11 5h16v1h1v1h1v24h-1v1h-1v1h-16v-1h-1v-1h-1v-24h1v-1h1z"/>
+    <path fill="#a07bdd" d="M10 6h17v26h-17z"/>
+    <path fill="#423476" d="M13 7h11v1h1v1h1v4h-1v1h-1v1h-11v-1h-1v-1h-1v-4h1v-1h1z"/>
+    <path fill="#9dedc9" d="M12 8h13v6h-13z"/>
+    <path fill="#235367" d="M16 9h2v1h-2zM20 9h3v1h-3zM17 10h1v1h-1zM22 10h1v1h-1zM17 11h1v1h-1zM21 11h1v1h-1zM16 12h3v1h-3zM20 12h3v1h-3z"/>
+  </g>
+  <g id="keys">
+    <path fill="#5e4188" d="M12 17h4v4h-4zM17 17h4v4h-4zM22 17h4v4h-4zM12 21h4v4h-4zM17 21h4v4h-4zM22 21h4v4h-4zM12 25h4v4h-4zM17 25h4v4h-4zM22 25h4v4h-4zM12 29h4v4h-4zM17 29h4v4h-4zM22 29h4v4h-4z"/>
+    <path fill="#efe2ff" d="M12 17h4v3h-4zM17 17h4v3h-4zM12 21h4v3h-4zM17 21h4v3h-4zM12 25h4v3h-4zM17 25h4v3h-4zM12 29h4v3h-4zM17 29h4v3h-4z"/>
+    <path fill="#e2cbff" d="M12 17h3v1h-3zM17 17h3v1h-3zM12 21h3v1h-3zM17 21h3v1h-3zM12 25h3v1h-3zM17 25h3v1h-3zM12 29h3v1h-3zM17 29h3v1h-3z"/>
+    <path fill="#ffe694" d="M22 17h4v3h-4zM22 21h4v3h-4zM22 25h4v3h-4zM22 29h4v3h-4z"/>
+    <path fill="#ffb764" d="M22 17h3v1h-3zM22 21h3v1h-3zM22 25h3v1h-3zM22 29h3v1h-3z"/>
+  </g>
+  <g id="pencil">
+    <path fill="#11142f" d="M24 22h4v1h-4zM24 23h1v1h-1zM28 23h1v1h-1zM24 24h1v1h-1zM29 24h1v1h-1zM24 25h1v1h-1zM30 25h1v1h-1zM25 26h1v1h-1zM31 26h1v1h-1zM26 27h1v1h-1zM32 27h1v1h-1zM27 28h1v1h-1zM33 28h1v1h-1zM28 29h1v1h-1zM29 30h1v1h-1zM30 31h1v1h-1zM33 31h1v1h-1zM31 32h2v1h-2z"/>
+    <path fill="#e4864b" d="M25 23h3v1h-3zM26 24h3v1h-3zM26 25h1v1h-1zM28 25h2v1h-2zM27 26h1v1h-1zM29 26h2v1h-2zM28 27h1v1h-1zM30 27h2v1h-2zM29 28h1v1h-1zM31 28h2v1h-2zM30 29h1v1h-1zM32 29h2v1h-2zM31 30h1v1h-1zM33 30h1v1h-1z"/>
+    <path fill="#fffbc3" d="M25 24h1v1h-1zM25 25h1v1h-1zM26 26h1v1h-1zM27 27h1v1h-1zM28 28h1v1h-1zM29 29h1v1h-1zM30 30h1v1h-1z"/>
+    <path fill="#ffe49b" d="M27 25h1v1h-1zM28 26h1v1h-1zM29 27h1v1h-1zM30 28h1v1h-1zM31 29h1v1h-1zM32 30h1v1h-1z"/>
+    <path fill="#ef829c" d="M31 31h2v1h-2z"/>
+  </g>
+  </g>
+</svg>
